@@ -54,6 +54,13 @@ BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删
 **推荐理由**：这家 Laksa 是我在新加坡吃过最好吃的 Laksa 了，本地人心目中 top 1, 去买折叠自行车的时候发现很多人排队，尝了一下真香。
 ![alt text](image-4.png)
 
+---
+
+### Bugis Teochew Beef Noodle（潮州牛肉粿条）
+**地址**：210 Lor 8 Toa Payoh, #01-72, Singapore 310210
+**推荐理由**：典型的熟食中心小摊，$1–10 就能吃饱。手打牛肉丸特别 Q 弹多汁，干捞粿条浇上浓稠的卤汁，记得挤点青柠汁进去，解腻又提鲜。注意周四休息。
+![Bugis Teochew Beef Noodle](bugis-teochew-beef-noodle.jpg)
+
 ## 新山
 
 ### Ong Shun Seafood Restaurant

@@ -52,6 +52,13 @@ Because my partner loves to eat, and although as a programmer I'm not particular
 **Recommendation**: This Laksa is the best I've had in Singapore, ranked top 1 among locals. I discovered it while buying a folding bike and noticed many people queuing. It was truly delicious.
 ![alt text](image-4.png)
 
+---
+
+### Bugis Teochew Beef Noodle
+**Address**: 210 Lor 8 Toa Payoh, #01-72, Singapore 310210
+**Recommendation**: A classic hawker stall where $1–10 gets you a full meal. The handmade beef balls are bouncy and juicy, and the dry noodles come with a thick, rich gravy. Squeeze some lime over them to cut the richness and brighten the flavor. Closed on Thursdays.
+![Bugis Teochew Beef Noodle](bugis-teochew-beef-noodle.jpg)
+
 ## Johor Bahru
 
 ### Ong Shun Seafood Restaurant
