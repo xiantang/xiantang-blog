@@ -5,21 +5,27 @@
 name: Build image
 
 on:
-  push:
-    branches: [ code ]
-    paths-ignore:
-      # 这些路径的内容进不了镜像，改了不该重新构建。
-      # 也顺带保证最后那步自动回填 appVersion 的 bot commit 不会循环触发构建
-      # （它只动 k8s/charts/**）。
-      - 'k8s/charts/**'
-      - 'k8s/argocd/**'
-      - 'k8s/scripts/**'
-      - 'k8s/README.md'
-      # 只匹配仓库根目录的 md（README/AGENTS），不会匹配 content/ 下的博客文章
-      - '*.md'
-      #
-      # 注意别把整个 k8s/** 加进来：Dockerfile.k8s 里有 COPY k8s/nginx.conf，
-      # 改 nginx 配置是必须重新构建镜像的。
+  # 2026-12 起 k8s.vim0.com 已停用，站点只走 GitHub Pages（deploy.yml）。
+  # 自动触发已关掉：AWS 那边的 OIDC role 已不可用，每次 push 都会在
+  # "Configure AWS credentials" 报 Not authorized to perform
+  # sts:AssumeRoleWithWebIdentity。保留 workflow_dispatch 以便将来手动重跑。
+  # 想恢复的话，把下面的 push 块取消注释即可。
+  #
+  # push:
+  #   branches: [ code ]
+  #   paths-ignore:
+  #   # 这些路径的内容进不了镜像，改了不该重新构建。
+  #   # 也顺带保证最后那步自动回填 appVersion 的 bot commit 不会循环触发构建
+  #   # （它只动 k8s/charts/**）。
+  #   - 'k8s/charts/**'
+  #   - 'k8s/argocd/**'
+  #   - 'k8s/scripts/**'
+  #   - 'k8s/README.md'
+  #   # 只匹配仓库根目录的 md（README/AGENTS），不会匹配 content/ 下的博客文章
+  #   - '*.md'
+  #   #
+  #   # 注意别把整个 k8s/** 加进来：Dockerfile.k8s 里有 COPY k8s/nginx.conf，
+  #   # 改 nginx 配置是必须重新构建镜像的。
   workflow_dispatch:
 
 env:
