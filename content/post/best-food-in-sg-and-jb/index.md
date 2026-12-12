@@ -61,6 +61,13 @@ BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删
 **推荐理由**：典型的熟食中心小摊，$1–10 就能吃饱。手打牛肉丸特别 Q 弹多汁，干捞粿条浇上浓稠的卤汁，记得挤点青柠汁进去，解腻又提鲜。注意周四休息。
 ![Bugis Teochew Beef Noodle](bugis-teochew-beef-noodle.jpg)
 
+---
+
+### 正文志记猪什汤大王 Cheng Mun Chee Kee Pig Organ Soup
+**地址**：24 Foch Rd, Singapore 209263
+**推荐理由**：Jalan Besar 一带的老字号猪杂汤，汤底清甜，猪肉片、猪肝、猪肚都很新鲜，没有腥味。卤猪脚也很入味。汤喝完可以去旁边的小窗口免费续汤，营业到凌晨，很适合当宵夜。饭点附近不好停车。
+![Cheng Mun Chee Kee Pig Organ Soup](cheng-mun-chee-kee.jpg)
+
 ## 新山
 
 ### Ong Shun Seafood Restaurant

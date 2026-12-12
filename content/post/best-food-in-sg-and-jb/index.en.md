@@ -59,6 +59,13 @@ Because my partner loves to eat, and although as a programmer I'm not particular
 **Recommendation**: A classic hawker stall where $1–10 gets you a full meal. The handmade beef balls are bouncy and juicy, and the dry noodles come with a thick, rich gravy. Squeeze some lime over them to cut the richness and brighten the flavor. Closed on Thursdays.
 ![Bugis Teochew Beef Noodle](bugis-teochew-beef-noodle.jpg)
 
+---
+
+### Cheng Mun Chee Kee Pig Organ Soup
+**Address**: 24 Foch Rd, Singapore 209263
+**Recommendation**: A long-running pig organ soup shop in the Jalan Besar area. The broth is clean and sweet, and the sliced pork, liver and stomach are all fresh with no gamey taste. The braised pig trotters are well-flavored too. You can get free soup refills at the little side window, and it stays open into the early morning, which makes it a great supper spot. Parking nearby is tough around meal times.
+![Cheng Mun Chee Kee Pig Organ Soup](cheng-mun-chee-kee.jpg)
+
 ## Johor Bahru
 
 ### Ong Shun Seafood Restaurant
