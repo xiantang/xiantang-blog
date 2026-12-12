@@ -55,7 +55,10 @@ jobs:
       run: echo "vim0.com" > public/CNAME
 
     # Step 6 - Push our generated site to our gh-pages branch
+    # PR 上只构建不发布：否则同仓库分支（比如 imgbot）的 PR 会在合并前
+    # 就把自己的内容推到 gh-pages，落后于 code 时等于把线上回滚。
     - name: Deploy
+      if: github.event_name != 'pull_request'
       uses: peaceiris/actions-gh-pages@v3
       with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
