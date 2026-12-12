@@ -79,6 +79,6 @@ BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删
 ## 马六甲
 
 ### Madam Yap Cendol（Yap Siew Kin Enterprise）
-**地址**：马六甲古城区，青云亭（Cheng Hoon Teng Temple）附近（Google Maps 搜 "Yap Siew Kin Enterprise" 即可）
+**地址**：27B, Lorong Hang Jebat, 75200 Melaka, 马来西亚
 **推荐理由**：马六甲的 cendol 一定要吃用本地椰糖（gula melaka）做的，这家的椰糖是自己手工熬的，焦香浓郁，配上绿色的班兰粉条、红豆和刨冰，甜而不腻。招牌是榴莲 cendol。店里还卖 Putu Piring（状元糕）、椰丝球（Onde-Onde）这些娘惹小点心，可以顺便尝尝。Google 上评分不高（被归成了杂货店），别被劝退，个人觉得这就是马六甲最好吃的 cendol。
 ![Madam Yap Cendol](madam-yap-cendol.jpg)

@@ -77,6 +77,6 @@ Because my partner loves to eat, and although as a programmer I'm not particular
 ## Malacca
 
 ### Madam Yap Cendol (Yap Siew Kin Enterprise)
-**Address**: Malacca old town, near Cheng Hoon Teng Temple (search "Yap Siew Kin Enterprise" on Google Maps)
+**Address**: 27B, Lorong Hang Jebat, 75200 Melaka, Malaysia
 **Recommendation**: In Malacca, cendol has to be made with local palm sugar (gula melaka), and this shop makes its own by hand. It's deep and caramel-fragrant, and together with the green pandan jelly noodles, red beans and shaved ice it's sweet without being cloying. The signature is the durian cendol. They also sell Nyonya snacks like Putu Piring and Onde-Onde, worth trying while you're there. Don't be put off by the low Google rating (it's listed as a grocery store). In my opinion this is the best cendol in Malacca.
 ![Madam Yap Cendol](madam-yap-cendol.jpg)
