@@ -1,13 +1,13 @@
 ---
-title: "在新加坡和新山吃过最好的食物（持续更新）"
+title: "在新加坡、新山和马六甲吃过最好的食物（持续更新）"
 date: 2025-11-01T10:00:00+08:00
 author: "xiantang"
-description: "A guide to the best food spots in Singapore and Johor Bahru."
+description: "A guide to the best food spots in Singapore, Johor Bahru and Malacca."
 draft: false
 ---
 
 
-# 个人在新加坡和新山吃过最好的食物（持续更新）
+# 个人在新加坡、新山和马六甲吃过最好的食物（持续更新）
 
 因为我对象特别喜欢吃，并且我作为一个程序员虽然对吃没有太在行，但是我对于找餐厅做 research 是非常专业的。
 BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删除。
@@ -75,3 +75,10 @@ BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删
 
 **推荐理由**：这家感觉是个人在吃过最好吃的海鲜餐厅了，都是本地人去吃的，环境也不错，价格也不贵。推荐黑胡椒螃蟹和奶油螃蟹，还有椒盐虾。最厉害是的超级鲜甜，就是黑胡椒螃蟹这么重口的情况下，蟹肉也是超级鲜甜，真的很厉害。
 ![alt text](b4ba7cf95dd0b9a41a98a9ea7fa12d8e.jpg)
+
+## 马六甲
+
+### Madam Yap Cendol（Yap Siew Kin Enterprise）
+**地址**：马六甲古城区，青云亭（Cheng Hoon Teng Temple）附近（Google Maps 搜 "Yap Siew Kin Enterprise" 即可）
+**推荐理由**：马六甲的 cendol 一定要吃用本地椰糖（gula melaka）做的，这家的椰糖是自己手工熬的，焦香浓郁，配上绿色的班兰粉条、红豆和刨冰，甜而不腻。招牌是榴莲 cendol。店里还卖 Putu Piring（状元糕）、椰丝球（Onde-Onde）这些娘惹小点心，可以顺便尝尝。
+![Madam Yap Cendol](madam-yap-cendol.jpg)

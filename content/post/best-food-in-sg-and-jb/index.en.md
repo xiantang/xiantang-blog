@@ -1,13 +1,13 @@
 ---
 
-title: "The Best Food I've Had in Singapore and Johor Bahru (Continuously Updated)"
+title: "The Best Food I've Had in Singapore, Johor Bahru and Malacca (Continuously Updated)"
 date: 2025-11-01T10:00:00+08:00
 author: "xiantang"
-description: "A guide to the best food spots in Singapore and Johor Bahru."
+description: "A guide to the best food spots in Singapore, Johor Bahru and Malacca."
 draft: false
 ---
 
-# The Best Food I've Had in Singapore and Johor Bahru (Continuously Updated)
+# The Best Food I've Had in Singapore, Johor Bahru and Malacca (Continuously Updated)
 
 Because my partner loves to eat, and although as a programmer I'm not particularly skilled in culinary matters, I am very professional when it comes to researching restaurants. BTW: The pictures are taken from Google Maps, so if there are any copyright issues, please contact me for removal.
 
@@ -73,3 +73,10 @@ Because my partner loves to eat, and although as a programmer I'm not particular
 
 **Recommendation**: This is probably the best seafood restaurant I've ever eaten at. It's popular among locals, has a nice environment, and is reasonably priced. I recommend the black pepper crab, butter crab, and salt and pepper shrimp. The most impressive is the incredibly fresh and sweet taste, even with the strong flavor of black pepper crab, the crab meat remains super fresh and sweet, which is truly remarkable.
 ![alt text](b4ba7cf95dd0b9a41a98a9ea7fa12d8e.jpg)
+
+## Malacca
+
+### Madam Yap Cendol (Yap Siew Kin Enterprise)
+**Address**: Malacca old town, near Cheng Hoon Teng Temple (search "Yap Siew Kin Enterprise" on Google Maps)
+**Recommendation**: In Malacca, cendol has to be made with local palm sugar (gula melaka), and this shop makes its own by hand. It's deep and caramel-fragrant, and together with the green pandan jelly noodles, red beans and shaved ice it's sweet without being cloying. The signature is the durian cendol. They also sell Nyonya snacks like Putu Piring and Onde-Onde, worth trying while you're there.
+![Madam Yap Cendol](madam-yap-cendol.jpg)
