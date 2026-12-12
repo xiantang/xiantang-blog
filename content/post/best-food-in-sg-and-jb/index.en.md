@@ -1,13 +1,13 @@
 ---
 
-title: "The Best Food I've Had in Singapore, Johor Bahru and Malacca (Continuously Updated)"
+title: "The Best Food I've Had in Southeast Asia (Continuously Updated)"
 date: 2025-11-01T10:00:00+08:00
 author: "xiantang"
-description: "A guide to the best food spots in Singapore, Johor Bahru and Malacca."
+description: "A guide to the best food spots in Southeast Asia: Singapore, Johor Bahru, Malacca and Bangkok."
 draft: false
 ---
 
-# The Best Food I've Had in Singapore, Johor Bahru and Malacca (Continuously Updated)
+# The Best Food I've Had in Southeast Asia (Continuously Updated)
 
 Because my partner loves to eat, and although as a programmer I'm not particularly skilled in culinary matters, I am very professional when it comes to researching restaurants. BTW: The pictures are taken from Google Maps, so if there are any copyright issues, please contact me for removal.
 
@@ -80,3 +80,10 @@ Because my partner loves to eat, and although as a programmer I'm not particular
 **Address**: 27B, Lorong Hang Jebat, 75200 Melaka, Malaysia
 **Recommendation**: In Malacca, cendol has to be made with local palm sugar (gula melaka), and this shop makes its own by hand. It's deep and caramel-fragrant, and together with the green pandan jelly noodles, red beans and shaved ice it's sweet without being cloying. The signature is the durian cendol. They also sell Nyonya snacks like Putu Piring and Onde-Onde, worth trying while you're there. Don't be put off by the low Google rating (it's listed as a grocery store). In my opinion this is the best cendol in Malacca.
 ![Madam Yap Cendol](madam-yap-cendol.jpg)
+
+## Bangkok
+
+### Nai Ek Roll Noodle
+**Address**: 442 Yaowarat Soi 9, Samphanthawong, Bangkok 10100, Thailand
+**Recommendation**: A long-running kuay jab (rolled noodle) shop in Chinatown (Yaowarat), previously featured in the Michelin Guide. Rolled rice noodles in a sharp peppery clear broth, with crispy pork belly, liver, stomach and pork blood. The locals' favorite is the crispy pork belly roll noodle soup. The queue can be long but seats turn over fast, and it's open until midnight. Cash only.
+![Nai Ek Roll Noodle](nai-ek-roll-noodle.jpg)

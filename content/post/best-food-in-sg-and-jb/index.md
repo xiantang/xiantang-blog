@@ -1,13 +1,13 @@
 ---
-title: "在新加坡、新山和马六甲吃过最好的食物（持续更新）"
+title: "在东南亚吃过最好的食物（持续更新）"
 date: 2025-11-01T10:00:00+08:00
 author: "xiantang"
-description: "A guide to the best food spots in Singapore, Johor Bahru and Malacca."
+description: "A guide to the best food spots in Southeast Asia: Singapore, Johor Bahru, Malacca and Bangkok."
 draft: false
 ---
 
 
-# 个人在新加坡、新山和马六甲吃过最好的食物（持续更新）
+# 个人在东南亚吃过最好的食物（持续更新）
 
 因为我对象特别喜欢吃，并且我作为一个程序员虽然对吃没有太在行，但是我对于找餐厅做 research 是非常专业的。
 BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删除。
@@ -82,3 +82,10 @@ BTW: 图是从 Google Map 上截的，所以如果有版权问题请联系我删
 **地址**：27B, Lorong Hang Jebat, 75200 Melaka, 马来西亚
 **推荐理由**：马六甲的 cendol 一定要吃用本地椰糖（gula melaka）做的，这家的椰糖是自己手工熬的，焦香浓郁，配上绿色的班兰粉条、红豆和刨冰，甜而不腻。招牌是榴莲 cendol。店里还卖 Putu Piring（状元糕）、椰丝球（Onde-Onde）这些娘惹小点心，可以顺便尝尝。Google 上评分不高（被归成了杂货店），别被劝退，个人觉得这就是马六甲最好吃的 cendol。
 ![Madam Yap Cendol](madam-yap-cendol.jpg)
+
+## 曼谷
+
+### Nai Ek Roll Noodle（ร้านก๋วยจั๊บนายเอ็ก）
+**地址**：442 Yaowarat Soi 9, Samphanthawong, Bangkok 10100, 泰国
+**推荐理由**：唐人街（耀华力路）的老字号粿汁（卷粉）店，曾入选米其林指南。胡椒味很冲的清汤里是卷成筒的粿条，配脆皮烧肉、猪肝、猪肚、猪血，本地人最爱点脆皮烧肉粿汁。排队的人多但翻台很快，营业到午夜。只收现金。
+![Nai Ek Roll Noodle](nai-ek-roll-noodle.jpg)
