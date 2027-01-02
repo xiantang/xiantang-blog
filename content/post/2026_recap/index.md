@@ -19,11 +19,11 @@ draft: false
 
 刚开始玩的时候我问它：
 
-> how do I enjoy the rdr2?
+how do I enjoy the rdr2?
 
 玩到第四章的时候，我跟它说：
 
-> 我们救回jack 了
+我们救回jack 了
 
 我也不知道从什么时候开始，救 Jack 这件事情我也有一份功劳了。
 
